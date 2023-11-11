@@ -1,5 +1,5 @@
 ## Overview
-The PotentiometerRead library provides an interface for reading values from a ```potentiometer``` connected to an Arduino board.
+The PotentiometerRead library provides an interface for reading values from a ```potentiometer``` connected to an Arduino board. It uses a time based algorithm to filter out noise/slow reading outputs. 
 ## Class Definition
     class PotentiometerRead {
     public:
