@@ -58,7 +58,6 @@ Sets the debounce delay value. This is used to eliminate noise in the potentiome
 Returns the current debounce delay value.
 
 ## Protected Methods
-### updateReading
     void updateReading();
 This method is called internally by the ```readValue``` method and is responsible for reading in a new value from the potentiometer, checking if it’s different from the ```lastReading```, and if enough time has passed (more than the debounce delay), it updates ```lastReading``` with the new mapped value (mapped value depends on ```reverseP_Direction```.
 
